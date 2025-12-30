@@ -5,7 +5,7 @@ import Home from './pages/Home'
 import Book from './pages/Book'
 import Gallery from './pages/Gallery'
 import About from './pages/About'
-import Contact from './pages/Contact'
+
 
 
 const App = () => {
@@ -16,7 +16,6 @@ const App = () => {
         <Route path='/' element={<Home />} />
         <Route path='/gallery' element={<Gallery />} />
         <Route path='/about' element={<About />} />
-        <Route path='/contact' element={<Contact />} />
         <Route path='/book' element={<Book />} />
       </Routes>
     </div>

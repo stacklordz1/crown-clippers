@@ -74,7 +74,7 @@ const Home = () => {
             <h1 className='text-4xl font-bold mb-4'>Welcome to Crown & Clippers</h1>
             <h3 className='text-2xl'>where style meets precision</h3>
             <p className='mt-4 mb-20 text-xl'>Timeless cuts, clean fades, and professional grooming for every man.</p>
-            <Link to='/book' className=' animate-bounce mt-6 border border-gray-600 bg-black text-white px-6 py-4 rounded-full font-semibold hover:bg-gray-200 hover:text-black transition duration-300'>Book an Appointment</Link>
+            <Link to='/book' className='inline-block animate-bounce mt-6 border border-gray-600 bg-black text-white px-6 py-4 rounded-full font-semibold hover:bg-gray-200 hover:text-black transition duration-300'>Book an Appointment</Link>
           </div>
         </div>
       </div>
@@ -114,7 +114,7 @@ const Home = () => {
               At Crown & Clippers ,
               it’s not just a haircut—it’s a statement. <br />  Book your spot today and redefine your look.</p>
 
-            <Link className='inline-block font-semibold border border-gray-600  text-lg rounded-full py-2 px-6 hover:text-black hover:bg-white transition duration-300'
+            <Link className='animate-bounce inline-block font-semibold border border-gray-600  text-lg rounded-full py-2 px-6 hover:text-black hover:bg-white transition duration-300'
               to="/about">Learn more</Link>
           </div>
         </div>
@@ -136,7 +136,7 @@ const Home = () => {
         </div>
         {/* Gallery CTA */}
         <div className='mt-12 text-center' >
-          <Link to='/gallery' className='inline-block font-semibold border border-gray-600 text-lg px-6 py-2 rounded-full hover:bg-white hover:text-black transition duration-300'>
+          <Link to='/gallery' className='animate-bounce inline-block font-semibold border border-gray-600 text-lg px-6 py-2 rounded-full hover:bg-white hover:text-black transition duration-300'>
             View Full Gallery
           </Link>
         </div>
