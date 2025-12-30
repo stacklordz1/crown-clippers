@@ -20,8 +20,8 @@ const Book = () => {
   }
 
   return (
-    <div className='min-h-screen bg-black text-white flex items-center justify-center px-6'>
-      <div className='w-full max-w-xl bg-neutral-900 rounded-2xl shadow-lg p-8'>
+    <div className='min-h-screen mt-10 bg-black text-white flex items-center justify-center px-6'>
+      <div className='w-full  max-w-xl bg-neutral-900 rounded-2xl shadow-lg p-8'>
         {/* Header */}
         <div className='text-center mb-8'>
           <h1 className='text-3xl font-serif font-bold mb-2'>Book an Appointment</h1>
